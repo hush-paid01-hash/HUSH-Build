@@ -1,0 +1,37 @@
+{
+  "name": "hush-browser",
+  "version": "1.1.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "expo": "~58.1.4",
+    "expo-camera": "~58.0.15",
+    "expo-dev-client": "~58.0.23",
+    "expo-file-system": "~58.0.18",
+    "expo-local-authentication": "~58.0.3",
+    "expo-secure-store": "~58.0.4",
+    "expo-sharing": "~58.0.24",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-web": "^0.21.4",
+    "react-native-webview": "14.0.1"
+  },
+  "devDependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
